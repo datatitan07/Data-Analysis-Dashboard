@@ -16,3 +16,10 @@ Questions(KPIs):
 •	Highest selling category?
 # Dashboard Interaction:
 <a href= "https://github.com/datatitan07/Data-Analysis-Dashboard/blob/main/Screenshot%202026-08-20%20225806.png">Dataset</a>
+## Process:
+-Verify data for any missing values and anomalies, and sort out the same.
+-Made sure data is consistent and clean with respect to data type, data format and values used.
+-Created pivot tables according to the questions asked.
+-Merge all pivot tables into one dashboard and apply slicer to make dynamic.
+# Dashboard:
+<img width="1902" height="740" alt="Screenshot 2026-08-20 225806" src="https://github.com/user-attachments/assets/2e9be441-b50c-4d33-b824-bf4976c58750" />
