@@ -23,7 +23,8 @@ Questions(KPIs):
 -Merge all pivot tables into one dashboard and apply slicer to make dynamic.
 # Dashboard:
 <img width="1902" height="740" alt="Screenshot 2026-08-20 225806" src="https://github.com/user-attachments/assets/2e9be441-b50c-4d33-b824-bf4976c58750" />
-## Project Insights:
+
+# Project Insights:
 
 •	Women are more likely to buy compared to men(~65%)
 •	Maharashtra, Karnataka and Uttar Pradesh are the top 3 states(~35%)
