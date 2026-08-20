@@ -24,9 +24,11 @@ Questions(KPIs):
 # Dashboard:
 <img width="1902" height="740" alt="Screenshot 2026-08-20 225806" src="https://github.com/user-attachments/assets/2e9be441-b50c-4d33-b824-bf4976c58750" />
 ## Project Insights:
+
 •	Women are more likely to buy compared to men(~65%)
 •	Maharashtra, Karnataka and Uttar Pradesh are the top 3 states(~35%)
 •	Adult age group (30-49 yrs) is max contributing(~50%)
 •	Amazon, Flipkart and Myntra channels are max contributing(~80%)
 ## Final Conclusion:
+
 •	Target women customers of age group (30-49yrs) living in MH, KT, and UP by showing  ads/offers /coupons available on Amazon,Flipkart and Myntra
